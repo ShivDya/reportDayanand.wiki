@@ -23,3 +23,9 @@ Subject - science and math
 Chapter name -  1 and 4
 Topics -  quadratic equattion and reflection of light
 solved - 14 and 8 today"
+
+Date - 26/8/2021
+Report Card - dayanand yadav
+Subject - math and science
+Chapter & topic Name -circle
+Question so 13
