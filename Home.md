@@ -29,3 +29,20 @@ Report Card - dayanand yadav
 Subject - math and science
 Chapter & topic Name -circle
 Question so 13
+
+Date - 27  8  2021
+Report Card - dayanand
+Chapter & topic Name - reflective index and circle  science math
+Question solved - 10 and 4
+
+Date - 28/08/21
+Report Card -  dayanand
+Subject - math, 
+Chapter & topic - circle
+Question solved -14
+
+Date - 29 8 2021
+Report Card - dayanand  yadav
+Subject -  math
+Chapter & topic Name -circle
+Question solved -9
